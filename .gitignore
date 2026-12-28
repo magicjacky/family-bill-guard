@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.zip
+fengze_avatar_512.png
+.DS_Store
+Thumbs.db

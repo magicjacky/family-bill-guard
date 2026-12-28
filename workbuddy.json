@@ -1,0 +1,16 @@
+{
+  "display_name": "家庭钱袋子大体检",
+  "display_name_en": "Family Bill Guard · Offline Visual Subscription Auditor",
+  "description_zh": "纯本地断网运行的微信+支付宝年度/季度账单可视化体检网页生成器：严守真账单绝不上传云端铁律，一键生成拔网线双击即开的离线单文件 HTML，内置卡通聚光灯捉贼剧场、全年资金流向动态桑基图、12 月双坐标柱线走势与罗盘、频次×金额四象限气泡坐标（绿区护水电物业不误杀，红区锁定两头重扣与首月低价涨价会员）、24 小时极坐标花钱生物钟、可排序动态图标排行榜表格、断网一键存竖版海报发配偶、12315 退费话术与 3 个月增量复查对比，支持三口之家、独居上班族、帮父母查乱扣费三套预设与自定义换算物。",
+  "description_en": "Generate a 100% offline, zero-upload single-file HTML visual bill auditor for WeChat Pay and Alipay CSV statements: features a cartoon spotlight thief-catcher theater, animated Sankey cashflow diagram, 12-month dual-axis bar/line trend chart, frequency-vs-amount bubble quadrant shielding utilities while exposing duplicate and bait-and-jump subscriptions, 24-hour polar spending radar clock, sortable icon table with 12-month mini sparklines, offline PNG poster export, refund scripts, and quarterly diff.",
+  "examples_zh": [
+    "用「家庭钱袋子大体检」技能，在当前文件夹生成一份默认三口之家版的断网查账单文件网页，帮我把续费小偷金额换算成 200 元一顿的家庭大火锅",
+    "用「家庭钱袋子大体检」技能，给我定制一份独居上班族版断网查账网页：排除公司报销垫付和花呗还款，把房租和地铁通勤月卡放进绿区保护，换算物改成 30 元一杯的手冲咖啡",
+    "用「家庭钱袋子大体检」技能，帮我父母定制一份防手机乱扣费断网查账网页：剔除儿女转生活费和定期存款，把有线电视和老人机话费护在绿区，换算物改成 100 元一趟的菜场买菜钱"
+  ],
+  "examples_en": [
+    "Use Family Bill Guard to generate the default family offline single-file HTML bill auditor converting hidden subscriptions into 200 CNY hotpot dinners",
+    "Build a solo commuter edition of Family Bill Guard excluding work reimbursements, shielding rent and subway passes, and converting subscription leaks into 30 CNY pour-over coffees",
+    "Build a parents anti-hidden-charge edition of Family Bill Guard excluding family allowance transfers, shielding cable TV and phone bills, and converting leaks into 100 CNY grocery trips"
+  ]
+}
